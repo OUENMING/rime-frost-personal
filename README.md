@@ -7,7 +7,7 @@ Aries 的白霜拼音三端同步仓库：桌面（小狼毫/AIME）与 iPhone �
 
 - 白霜拼音 1.0.6（gaboolic/rime-frost，GPL-3.0）：`rime_frost`（全拼）、`rime_frost_double_pinyin_flypy`（小鹤双拼）、`rime_frost_t9`（九键）
 - 词库：`cn_dicts/`（8105/41448/GB18030-2022/base/ext/others/corrections/tencent）+ `cn_dicts_cell/` 细胞词库 + `cn_dicts_wb/`、`cn_dicts_common/`。composite/base/ext/medication/game/food 因推送通道单文件上限拆成多个文件，内容与上游一致；tencent 与桌面一致保持未启用（import 已注释）
-- 其他方案文件整份保留：五笔、注音、仓颉、朙月拼音、各双拼变体、笔画九键等（`default.yaml` 的 schema_list 只启用全拼/小鹤/九键，其余方案文件在仓内备用）
+- 其他方案文件整份保留：五笔、注音、仓颉、朙月拼音、各双拼变体、笔画九键等（`default.yaml` 的 schema_list 只启用白霜全拼，小鹤/九键及其余方案文件在仓内备用（取消注释即可启用））
 - `essay.txt`、`zh-moqi.gram`、`opencc/`（含 .ocd2）、`custom_phrase.txt`（个人快捷短语）均已包含
 - 拆字反查已指向 extended 词典，避免手机重复编译一份 60MB 词库
 - 英文：`melt_eng` + `en_dicts/en_ext`（含个人英文补充）
