@@ -15,7 +15,9 @@ import_tables:
   - cn_dicts/base22     # 基础词库（拆分 2/2）
   - cn_dicts/ext1      # 扩展词库
   - cn_dicts/ext2      # 扩展词库
-  # - cn_dicts/tencent  # 腾讯词向量（大词库，部署时间较长）
+  # - cn_dicts/tencent_1  # 腾讯词向量（大词库，部署时间较长；原文件拆为 3 个）
+  # - cn_dicts/tencent_2
+  # - cn_dicts/tencent_3
   - cn_dicts/others   # 一些杂项
   - cn_dicts/corrections # 错音错字提示
 
