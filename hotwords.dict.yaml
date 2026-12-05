@@ -1,0 +1,1309 @@
+﻿# Rime dictionary
+# encoding: utf-8
+# 鐑瘝琛細姣忓懆鏇存柊锛屾潈閲嶄负鐧介湝璇嶉灏哄害锛堜竾璞″昂搴﹂渶闄や互 pi锛?---
+name: hotwords
+version: "2026-12-04"
+sort: by_weight
+...
+# 璇嶆潯鏍煎紡锛氳瘝<TAB>鎷奸煶<TAB>鏉冮噸
+# iOS personal picks 2026-12-04
+七欧元	qi ou yuan	2000
+交换码	jiao huan ma	2000
+做饭指南	zuo fan zhi nan	2000
+加拿大鹅	jia na da e	2000
+哈曼卡顿	ha man ka dun	2000
+技能点	ji neng dian	2000
+教学周	jiao xue zhou	2000
+照烧鸡腿	zhao shao ji tui	2000
+蒜蓉粉丝	suan rong fen si	2000
+零食柜子	ling shi gui zi	2000
+顶号	ding hao	2000
+调调色	tiao diao se	2000
+转录翻译	zhuan lu fan yi	2000
+德龙	de long	2000
+幽灵之战	you ling zhi zhan	2000
+奖励资金	jiang li zi jin	2000
+俩周	lia zhou	2000
+虎崽	hu zai	2000
+茶茶	cha cha	2000
+老中	lao zhong	2000
+精神状况	jing shen zhuang kuang	2000
+基本礼貌	ji ben li mao	2000
+直连叉叉	zhi lian cha cha	2000
+# layer1 AI mined 2026-12-05
+缪缪	miu miu	2000
+区恩铭	ou en ming	1787
+恩铭	en ming	1787
+林铭	lin ming	1316
+卡内基梅隆	ka nei ji mei long	1033
+机构邮箱	ji gou you xiang	1033
+候选窗	hou xuan chuang	1033
+邻键	lin jian	1033
+网络药理学	wang luo yao li xue	881
+停机期	ting ji qi	823
+学术主页	xue shu zhu ye	823
+零联网	ling lian wang	759
+锁文件	suo wen jian	759
+核心靶点	he xin ba dian	759
+神经段	shen jing duan	687
+方案选单	fang an xuan dan	687
+盯守	ding shou	687
+靶点对	ba dian dui	687
+免费档	mian fei dang	687
+经济学本科	jing ji xue ben ke	687
+测试流量	ce shi liu liang	604
+语法模型	yu fa mo xing	604
+挖词	wa ci	604
+续跑	xu pao	504
+误纠	wu jiu	504
+新词发现	xin ci fa xian	504
+词频尺度	ci pin chi du	391
+兜底识别	dou di shi bie	370
+说话人分离	shuo hua ren fen li	370
+种子层	zhong zi ceng	370
+课号	ke hao	370
+实时分钟	shi shi fen zhong	370
+代付账户	dai fu zhang hu	370
+实验码	shi yan ma	370
+分项账单	fen xiang zhang dan	370
+拆字反查	chai zi fan cha	370
+注册信	zhu ce xin	370
+考点手册	kao dian shou ce	370
+实体归一化	shi ti gui yi hua	370
+跨数据库	kua shu ju ku	370
+一致性核查	yi zhi xing he cha	370
+结构化抽取	jie gou hua chou qu	370
+首字延迟	shou zi yan chi	351
+回放评测	hui fang ping ce	351
+错字注入	cuo zi zhu ru	328
+离线评测	li xian ping ce	328
+个人语料	ge ren yu liao	304
+同步重排	tong bu chong pai	304
+拼音内嵌	pin yin nei qian	276
+错字注入集	cuo zi zhu ru ji	276
+邻键纠错	lin jian jiu cuo	276
+黑白双套	hei bai shuang tao	276
+服务端代拉	fu wu duan dai la	243
+纠错门控	jiu cuo men kong	243
+神经重排	shen jing chong pai	243
+本地重排	ben di chong pai	243
+增量落盘	zeng liang luo pan	204
+快照回滚	kuai zhao hui gun	204
+条数熔断	tiao shu rong duan	204
+升级链	sheng ji lian	204
+整句重排	zheng ju chong pai	204
+云端重排	yun duan chong pai	204
+跨句上下文	kua ju shang xia wen	204
+课前回顾	ke qian hui gu	151
+课后笔记	ke hou bi ji	151
+当场问	dang chang wen	151
+数据简报	shu ju jian bao	151
+音节光标	yin jie guang biao	151
+横向候选	heng xiang hou xuan	151
+版本锁	ban ben suo	151
+原子代际	yuan zi dai ji	151
+热词包	re ci bao	151
+抽样核对	chou yang he dui	151
+逐行核对	zhu hang he dui	151
+人工修订	ren gong xiu ding	151
+场景文件	chang jing wen jian	151
+# iflytek hotwords decoded 2026-12-05 (route A anchor, lexicon-confirmed, frost<2000)
+安检	an jian	2000
+巴伦	ba lun	2000
+白泽	bai ze	2000
+本菲	ben fei	58
+别做	bie zuo	2000
+曹梓	cao zi	52
+曾为	ceng wei	17
+长生	chang sheng	116
+陈景	chen jing	494
+陈平	chen ping	2000
+橙色	cheng se	615
+痴情	chi qing	8
+川汇区	chuan hui qu	747
+创伤	chuang shang	2000
+得失	de shi	363
+等你等到	deng ni deng dao	367
+邓志	deng zhi	412
+豆皮	dou pi	2000
+二郎	er lang	52
+翻过	fan guo	390
+飞鸟	fei niao	2000
+飞跃	fei yue	279
+非正式	fei zheng shi	747
+风吹走	feng chui zou	747
+高等	gao deng	2000
+给不了你	gei bu liao ni	367
+哈德逊	ha de xun	747
+喊声	han sheng	144
+轰轰	hong hong	128
+湖边	hu bian	102
+花街	hua jie	1126
+荒野	huang ye	146
+借来	jie lai	103
+金石	jin shi	2000
+金童	jin tong	2000
+金秀	jin xiu	682
+锦衣	jin yi	655
+喀纳斯	ka na si	8
+康康	kang kang	18
+孔雀舞	kong que wu	747
+离不	li bu	116
+李国	li guo	483
+李若	li ruo	38
+两杯	liang bei	2000
+廖子	liao zi	260
+六折	liu zhe	2000
+露露	lu lu	179
+栾城	luan cheng	38
+落幕	luo mu	126
+落日	luo ri	2000
+略略略略	lve lve lve lve	367
+马背	ma bei	2000
+马哈拉	ma ha la	747
+麻辣烫	ma la tang	747
+马宁	ma ning	2000
+慢步	man bu	562
+勉为其难	mian wei qi nan	367
+摩洛	mo luo	2000
+南国	nan guo	2000
+男频	nan pin	2000
+潘启	pan qi	16
+片刻	pian ke	487
+启程	qi cheng	434
+前科	qian ke	906
+前行	qian xing	630
+青灯	qing deng	2000
+情非得已	qing fei de yi	367
+青海省	qing hai sheng	747
+清清	qing qing	2000
+秋月	qiu yue	2000
+入梦	ru meng	138
+萨多	sa duo	2000
+三脚猫	san jiao mao	4
+伤了心	shang le xin	19
+潲水	shao shui	434
+深爱过	shen ai guo	747
+神农	shen nong	14
+盛宴	sheng yan	84
+十次	shi ci	2000
+双子座	shuang zi zuo	747
+思念	si nian	2000
+送我	song wo	2000
+孙佳	sun jia	362
+泰山	tai shan	40
+桃花	tao hua	560
+天道	tian dao	418
+天凉	tian liang	354
+听闻	ting wen	72
+童话	tong hua	1057
+万福	wan fu	22
+忘不掉的	wang bu diao de	367
+忘川	wang chuan	539
+我该怎么	wo gai zen me	1
+我们真的	wo men zhen de	367
+我试	wo shi	2000
+污点	wu dian	749
+希尔	xi er	38
+小的时	xiao de shi	747
+兴安	xing an	51
+醒着	xing zhe	474
+熊猫	xiong mao	40
+蓄谋	xu mou	112
+许鑫	xu xin	343
+徐永	xu yong	103
+雪莉	xue li	2000
+杨涵	yang han	3
+养心	yang xin	22
+遗弃	yi qi	2000
+又到	you dao	2000
+云儿	yun er	8
+蚱蜢	zha meng	2000
+张泽	zhang ze	210
+正月	zheng yue	54
+执笔	zhi bi	2000
+中秋	zhong qiu	28
+周年纪	zhou nian ji	747
+周亚	zhou ya	2000
+# iflytek userwords gap 2026-12-05 (xf_userword len2-4, lexicon-confirmed, missing/zero in frost)
+啊对	a dui	2000
+阿思	a si	2000
+唉唉	ai ai	74
+爱的四	ai de si	747
+艾利	ai li	102
+安省	an sheng	143
+安慰人	an wei ren	747
+奥莱	ao lai	2000
+霸霸	ba ba	2000
+八点五十	ba dian wu shi	367
+八翼	ba yi	308
+拜拜拜	bai bai bai	747
+百师	bai shi	478
+办吧	ban ba	2000
+班的	ban de	2000
+半小	ban xiao	22
+帮我写	bang wo xie	747
+帮助我	bang zhu wo	747
+保分	bao fen	2000
+包装的	bao zhuang de	747
+背背	bei bei	325
+被孤立	bei gu li	747
+被骂了	bei ma le	747
+被我妈	bei wo ma	747
+本地的	ben di de	747
+崩溃的	beng kui de	747
+比的	bi de	2000
+比较放心	bi jiao fang xin	367
+比上次	bi shang ci	747
+边上课	bian shang ke	747
+别别	bie bie	9
+别点	bie dian	2000
+别关	bie guan	756
+不熬了	bu ao le	747
+不戳	bu chuo	59
+不到了	bu dao le	747
+不方便的	bu fang bian de	367
+不哈	bu ha	2000
+不开麦	bu kai mai	747
+不困了	bu kun le	747
+不能改	bu neng gai	747
+不是不是	bu shi bu shi	367
+不是给	bu shi gei	747
+不是去	bu shi qu	747
+不无聊	bu wu liao	747
+不喜欢吃	bu xi huan chi	367
+不喜欢了	bu xi huan le	367
+不像我	bu xiang wo	747
+不凶	bu xiong	2000
+不要留	bu yao liu	747
+不咋滴	bu za di	101
+不转了	bu zhuan le	747
+才吃	cai chi	2000
+才有空	cai you kong	747
+惨啊	can a	2000
+惨的	can de	2000
+参考下	can kao xia	747
+残忍了	can ren le	747
+操心着	cao xin zhe	747
+测试完	ce shi wan	747
+差别大	cha bie da	747
+差不到	cha bu dao	629
+差不多的	cha bu duo de	367
+差那么多	cha na me duo	367
+超级大	chao ji da	747
+超级多	chao ji duo	747
+超级好看	chao ji hao kan	367
+超想	chao xiang	1054
+撤回了	che hui le	747
+陈乐	chen le	292
+陈敏	chen min	369
+陈瑶	chen yao	2000
+吃的好	chi de hao	174
+吃完饭来	chi wan fan lai	367
+出成绩	chu cheng ji	747
+出我	chu wo	2000
+床睡	chuang shui	7
+纯纯纯	chun chun chun	747
+存的	cun de	2000
+打车啊	da che a	747
+大概几点	da gai ji dian	367
+大慨	da kai	2000
+大岭	da ling	569
+大牛逼	da niu bi	747
+大普	da pu	93
+打完啦	da wan la	747
+大晚上	da wan shang	747
+大晚上的	da wan shang de	367
+大学的	da xue de	747
+打一	da yi	2000
+带杯	dai bei	2000
+带不	dai bu	754
+代肝	dai gan	366
+带几个	dai ji ge	747
+带我吗	dai wo ma	747
+但不排除	dan bu pai chu	367
+但不知道	dan bu zhi dao	367
+但好像	dan hao xiang	747
+蛋仔	dan zai	2000
+当老师	dang lao shi	747
+当然没有	dang ran mei you	367
+到爆	dao bao	25
+到的	dao de	2000
+到杭州	dao hang zhou	747
+到后面	dao hou mian	747
+到啥了	dao sha le	747
+到我家	dao wo jia	747
+到中午	dao zhong wu	747
+得饱	de bao	2000
+得成	de cheng	357
+的到	de dao	2000
+得等	de deng	2000
+的多	de duo	2000
+的就是	de jiu shi	747
+的课	de ke	2000
+的那个	de na ge	747
+的人	de ren	2000
+的严	de yan	2000
+的也多	de ye duo	747
+得早	de zao	2000
+得早起	de zao qi	747
+得找	de zhao	2000
+等那个	deng na ge	747
+地步了	di bu le	747
+第二题	di er ti	747
+地方了	di fang le	747
+电话来	dian hua lai	747
+电脑了	dian nao le	747
+电子的	dian zi de	747
+丁达尔	ding da er	747
+懂懂懂	dong dong dong	301
+懂你的	dong ni de	747
+东西了	dong xi le	747
+都不看	dou bu kan	747
+都不让	dou bu rang	747
+都不太	dou bu tai	747
+都好贵	dou hao gui	747
+都坏了	dou huai le	747
+都看不懂	dou kan bu dong	367
+都看不完	dou kan bu wan	367
+都靠	dou kao	2000
+都没发过	dou mei fa guo	367
+都没回	dou mei hui	747
+都没人	dou mei ren	747
+都没写	dou mei xie	747
+都没有用	dou mei you yong	367
+都配	dou pei	2000
+都去玩	dou qu wan	747
+都是泪	dou shi lei	747
+都是用	dou shi yong	747
+都有课	dou you ke	747
+斗争的	dou zheng de	747
+锻炼锻炼	duan lian duan lian	367
+短一点	duan yi dian	747
+对哎	dui ai	206
+对对	dui dui	30
+对对对对	dui dui dui dui	367
+对哦	dui o	2000
+对噢	dui o	2000
+堆人	dui ren	2000
+对耶	dui ye	2000
+对一下	dui yi xia	3
+蹲草	dun cao	2000
+蹲个	dun ge	2000
+多大来	duo da lai	747
+多点吧	duo dian ba	747
+多加点	duo jia dian	33
+多久啊	duo jiu a	747
+多久到	duo jiu dao	747
+多久的	duo jiu de	747
+多少吨	duo shao dun	747
+多晚	duo wan	2000
+二十来块	er shi lai kuai	367
+二题	er ti	2000
+而已啊	er yi a	747
+发货吗	fa huo ma	747
+发货呢	fa huo ne	747
+发货呀	fa huo ya	747
+发几个	fa ji ge	747
+发就行	fa jiu xing	747
+饭都没	fan dou mei	747
+饭都没有	fan dou mei you	367
+烦我	fan wo	105
+饭先	fan xian	707
+非常爱	fei chang ai	747
+非常安全	fei chang an quan	367
+分啊	fen a	2000
+分班了	fen ban le	747
+分开的	fen kai de	747
+肤浅了	fu qian le	747
+负一	fu yi	918
+感觉了	gan jue le	747
+干啥啥	gan sha sha	747
+肝完	gan wan	525
+感谢感谢	gan xie gan xie	367
+刚跟	gang gen	2000
+刚上完	gang shang wan	747
+刚洗	gang xi	2000
+刚下课	gang xia ke	747
+刚想问	gang xiang wen	747
+搞不	gao bu	76
+高端的	gao duan de	747
+搞孤立	gao gu li	747
+高一的	gao yi de	747
+搞这些	gao zhe xie	747
+高中的	gao zhong de	747
+个班	ge ban	571
+个饭	ge fan	2000
+个好	ge hao	2000
+个人呢	ge ren ne	747
+格外的	ge wai de	747
+个小时	ge xiao shi	747
+个字	ge zi	2000
+给老师	gei lao shi	747
+给你打	gei ni da	747
+给我了	gei wo le	747
+跟那些	gen na xie	747
+跟我弟	gen wo di	747
+公室	gong shi	2000
+工资高	gong zi gao	747
+狗啊	gou a	2000
+古见	gu jian	500
+挂吧	gua ba	2000
+挂机的	gua ji de	747
+挂机了	gua ji le	747
+广东了	guang dong le	747
+广佛	guang fu	723
+广州的	guang zhou de	747
+过度了	guo du le	747
+过个	guo ge	412
+国际教育	guo ji jiao yu	367
+过来的	guo lai de	747
+国内的	guo nei de	747
+国外的	guo wai de	747
+过一遍	guo yi bian	747
+过一次	guo yi ci	747
+哈顿	ha dun	2000
+哈哈嗝	ha ha ge	747
+哈哈哈嗝	ha ha ha ge	367
+哈哈好	ha ha hao	747
+哈哈我	ha ha wo	747
+哈利波特	ha li bo te	367
+还不确定	hai bu que ding	367
+还不睡啊	hai bu shui a	367
+还得去	hai de qu	747
+还得是	hai de shi	747
+还开着	hai kai zhe	747
+还没打	hai mei da	747
+还没动	hai mei dong	747
+还没发	hai mei fa	155
+还没回我	hai mei hui wo	367
+还没交	hai mei jiao	747
+还没起	hai mei qi	2
+还没去	hai mei qu	747
+还没人	hai mei ren	747
+还没退	hai mei tui	747
+还热	hai re	2000
+还是上午	hai shi shang wu	367
+还是小	hai shi xiao	747
+还挺好	hai ting hao	747
+还无聊	hai wu liao	747
+海鲜吃	hai xian chi	747
+还想去	hai xiang qu	747
+还要考试	hai yao kao shi	367
+还要上	hai yao shang	747
+还要上课	hai yao shang ke	367
+还有几个	hai you ji ge	367
+还有课	hai you ke	747
+还有空	hai you kong	747
+还有吗	hai you ma	747
+还有是	hai you shi	51
+还在不	hai zai bu	7
+还在排队	hai zai pai dui	367
+还在找	hai zai zhao	12
+好饱	hao bao	2000
+好不到	hao bu dao	747
+好残忍	hao can ren	747
+好成熟	hao cheng shu	747
+好吃多了	hao chi duo le	367
+好蠢	hao chun	2000
+好的好的	hao de hao de	367
+好的你	hao de ni	747
+好诶	hao ei	2000
+好高好高	hao gao hao gao	367
+好高级	hao gao ji	747
+好贵的	hao gui de	747
+好喝吗	hao he ma	747
+好看呢	hao kan ne	747
+好看死了	hao kan si le	367
+好可惜	hao ke xi	747
+好亏	hao kui	2000
+好奶	hao nai	2000
+好腻	hao ni	2000
+好牛	hao niu	2000
+好是	hao shi	2000
+好适合	hao shi he	747
+好玩的	hao wan de	747
+好玩点	hao wan dian	747
+好问题	hao wen ti	747
+好像比	hao xiang bi	747
+好像还	hao xiang hai	747
+好想看	hao xiang kan	747
+好虚	hao xu	2000
+好要	hao yao	2000
+好妖娆	hao yao rao	747
+好有	hao you	2000
+好友吗	hao you ma	747
+好自律	hao zi lv	747
+和你妈	he ni ma	747
+和我弟	he wo di	747
+和我说的	he wo shuo de	367
+很沉默	hen chen mo	747
+很抽象	hen chou xiang	747
+很好啦	hen hao la	747
+很浪费	hen lang fei	747
+很厉害了	hen li hai le	367
+很嘛	hen ma	2000
+很那	hen na	2000
+很牛逼	hen niu bi	747
+很牛了	hen niu le	747
+很缺	hen que	2000
+很傻逼	hen sha bi	747
+很熟悉	hen shu xi	747
+很小的	hen xiao de	747
+胡鑫	hu xin	98
+胡总	hu zong	2000
+花手	hua shou	403
+环境不错	huan jing bu cuo	367
+黄小	huang xiao	2000
+会吧	hui ba	2000
+会不会有	hui bu hui you	367
+会弹	hui dan	49
+回个家	hui ge jia	747
+会更大	hui geng da	747
+回家先	hui jia xian	747
+会了	hui le	2000
+回你	hui ni	28
+回去吃	hui qu chi	747
+会提前	hui ti qian	747
+货到	huo dao	1591
+活动了	huo dong le	747
+火漆印	huo qi yin	747
+几科	ji ke	2000
+记录了	ji lu le	747
+级长	ji zhang	2000
+加的	jia de	2000
+嘉颖	jia ying	6
+检查检查	jian cha jian cha	367
+检查一下	jian cha yi xia	367
+简单一点	jian dan yi dian	367
+件货	jian huo	212
+贱了	jian le	2000
+讲的啥	jiang de sha	747
+讲了吗	jiang le ma	747
+叫你发	jiao ni fa	747
+交委	jiao wei	2000
+教我的	jiao wo de	747
+阶段了	jie duan le	747
+截止了	jie zhi le	747
+晋级了	jin ji le	747
+尽量吧	jin liang ba	747
+今天买	jin tian mai	747
+今天中午	jin tian zhong wu	367
+经常去	jing chang qu	747
+精神了	jing shen le	747
+久啊	jiu a	2000
+就不该	jiu bu gai	747
+就不困了	jiu bu kun le	367
+九点到	jiu dian dao	747
+就多了	jiu duo le	747
+就多少	jiu duo shao	747
+就跟我	jiu gen wo	747
+就换	jiu huan	2000
+就叫我	jiu jiao wo	747
+就觉	jiu jue	2000
+九课	jiu ke	1330
+就困	jiu kun	2000
+就忙	jiu mang	2000
+就起了	jiu qi le	747
+就上课	jiu shang ke	747
+就这点	jiu zhe dian	747
+就这种	jiu zhe zhong	747
+就真的	jiu zhen de	747
+就昨天	jiu zuo tian	747
+卷啊	juan a	2000
+娟姐	juan jie	14
+开开开	kai kai kai	747
+开课了	kai ke le	747
+开慢	kai man	181
+开始的	kai shi de	747
+开始读	kai shi du	747
+开始害怕	kai shi hai pa	367
+开始上课	kai shi shang ke	367
+开头的	kai tou de	747
+开学啊	kai xue a	747
+开原	kai yuan	2000
+看不太	kan bu tai	747
+看都	kan dou	2000
+看过吗	kan guo ma	747
+看看这个	kan kan zhe ge	367
+看着都	kan zhe dou	747
+看这些	kan zhe xie	747
+考啥	kao sha	2000
+考试了	kao shi le	747
+考试吗	kao shi ma	747
+科代	ke dai	67
+可能来	ke neng lai	747
+可能去	ke neng qu	747
+可以吧	ke yi ba	747
+可以办	ke yi ban	747
+可以比	ke yi bi	747
+可以带	ke yi dai	747
+可以点	ke yi dian	747
+可以开	ke yi kai	747
+可以可以	ke yi ke yi	367
+可以啦	ke yi la	747
+可以来	ke yi lai	747
+可以来了	ke yi lai le	367
+可以了	ke yi le	747
+可以刷	ke yi shua	747
+可以玩	ke yi wan	747
+科组	ke zu	14
+肯定啊	ken ding a	747
+肯定比我	ken ding bi wo	367
+肯定不会	ken ding bu hui	367
+肯定不能	ken ding bu neng	367
+空吗	kong ma	2000
+夸张点	kua zhang dian	747
+快开学了	kuai kai xue le	367
+狂补	kuang bu	2000
+困成	kun cheng	32
+拉满了	la man le	747
+拉我去	la wo qu	747
+来不	lai bu	2000
+来的话	lai de hua	747
+来滴	lai di	2000
+来广州	lai guang zhou	747
+来就行	lai jiu xing	747
+来块	lai kuai	2000
+来算	lai suan	2000
+来晚	lai wan	1018
+浪费我	lang fei wo	747
+老啊	lao a	2000
+老多人了	lao duo ren le	367
+老家了	lao jia le	747
+老精神了	lao jing shen le	367
+老便宜了	lao pian yi le	367
+老师啊	lao shi a	747
+老师吗	lao shi ma	747
+老帅了	lao shuai le	747
+老喜欢	lao xi huan	747
+老喜欢了	lao xi huan le	367
+了啊	le a	2000
+了都	le dou	2000
+乐汇	le hui	2000
+了你	le ni	2000
+了啥	le sha	2000
+冷到	leng dao	2000
+里啊	li a	2000
+李春梅	li chun mei	747
+李工	li gong	2000
+立牌	li pai	33
+离谱的	li pu de	747
+离谱的是	li pu de shi	367
+离谱了	li pu le	747
+李生	li sheng	160
+礼物的	li wu de	747
+李小	li xiao	245
+里有	li you	2000
+俩了	lia le	2000
+练吧	lian ba	2000
+连帽	lian mao	2000
+联系吗	lian xi ma	747
+连下	lian xia	44
+两到	liang dao	913
+两个班	liang ge ban	747
+了解吗	liao jie ma	747
+聊天吧	liao tian ba	747
+聊天了	liao tian le	747
+廖伟	liao wei	2000
+林总	lin zong	2000
+刘晓玲	liu xiao ling	747
+录上	lu shang	2000
+路上了	lu shang le	747
+乱买	luan mai	2000
+罗春	luo chun	2000
+麻烦吗	ma fan ma	747
+妈妈们	ma ma men	747
+买笔	mai bi	53
+买那个	mai na ge	747
+慢慢等	man man deng	747
+慢死了	man si le	747
+蛮重要	man zhong yao	747
+没爱	mei ai	2000
+没笔	mei bi	392
+没尝到	mei chang dao	747
+没的	mei de	2000
+没地	mei di	2000
+没发了	mei fa le	747
+每个班	mei ge ban	747
+美国的	mei guo de	747
+没喝了	mei he le	747
+没货了	mei huo le	747
+没课了	mei ke le	747
+美琳	mei lin	382
+每年都得	mei nian dou de	367
+没票	mei piao	2000
+美琪	mei qi	747
+没事的	mei shi de	747
+没书	mei shu	2000
+没问题的	mei wen ti de	367
+没约	mei yue	2000
+没咋	mei za	2000
+没咋变	mei za bian	747
+梦想中	meng xiang zhong	747
+米兔	mi tu	114
+免疫了	mian yi le	747
+描述了	miao shu le	747
+明年了	ming nian le	747
+明天来	ming tian lai	747
+明天上课	ming tian shang ke	367
+莫得	mo de	246
+目标分	mu biao fen	747
+目标了	mu biao le	747
+目前是	mu qian shi	747
+墓土	mu tu	2000
+嗯晚安	n wan an	747
+哪班	na ban	1257
+那边啊	na bian a	747
+那边的	na bian de	747
+那加	na jia	2000
+那就等	na jiu deng	747
+那就看	na jiu kan	747
+那老师	na lao shi	747
+那么惨	na me can	747
+那明天	na ming tian	747
+那你们	na ni men	747
+那女	na nv	2000
+那其他	na qi ta	747
+哪上	na shang	376
+拿书	na shu	2000
+哪题	na ti	2000
+那挺好	na ting hao	747
+哪玩啊	na wan a	747
+那应该	na ying gai	747
+那这样	na zhe yang	747
+那真的	na zhen de	747
+那真的是	na zhen de shi	367
+那真是	na zhen shi	747
+难咯	nan ge	2000
+男号	nan hao	2000
+难哄	nan hong	18
+南木	nan mu	96
+难呢	nan ne	2000
+能回	neng hui	2000
+能看见我	neng kan jian wo	367
+你吧	ni ba	2000
+你补	ni bu	2000
+你不叫	ni bu jiao	747
+你不是去	ni bu shi qu	367
+你到了	ni dao le	747
+你多少	ni duo shao	747
+你姑姑	ni gu gu	747
+你害	ni hai	2000
+你还差	ni hai cha	747
+你还好	ni hai hao	747
+你还来吗	ni hai lai ma	367
+你好了	ni hao le	747
+你后天	ni hou tian	747
+你换	ni huan	2000
+你加了	ni jia le	747
+你加油	ni jia you	747
+你困吗	ni kun ma	747
+你来我这	ni lai wo zhe	367
+你两	ni liang	2000
+你吗	ni ma	2000
+你们店	ni men dian	747
+你们那边	ni men na bian	367
+你拍	ni pai	2000
+你去过	ni qu guo	747
+你日	ni ri	2000
+你舍友	ni she you	747
+你手机	ni shou ji	747
+你听听	ni ting ting	747
+你脱	ni tuo	2000
+你外婆	ni wai po	747
+你问问	ni wen wen	747
+你写了	ni xie le	747
+你写完	ni xie wan	747
+你学校	ni xue xiao	747
+你要把	ni yao ba	747
+你要来	ni yao lai	747
+你要有	ni yao you	747
+你有空	ni you kong	747
+你真的	ni zhen de	747
+你作业	ni zuo ye	747
+年级的	nian ji de	747
+年轻嘛	nian qing ma	747
+牛鬼	niu gui	2000
+努力学	nu li xue	747
+哦对	o dui	2000
+拍不到	pai bu dao	101
+排队了	pai dui le	747
+拍照吗	pai zhao ma	747
+跑图	pao tu	21
+喷点	pen dian	2000
+朋友的	peng you de	747
+朋友了	peng you le	747
+疲惫了	pi bei le	747
+七门	qi men	162
+前两	qian liang	304
+千三	qian san	2000
+签收了	qian shou le	747
+抢到的	qiang dao de	747
+抢位置	qiang wei zhi	747
+请假了	qing jia le	747
+情况了	qing kuang le	747
+穷啊	qiong a	2000
+球了	qiu le	2000
+去澳洲	qu ao zhou	747
+区别吗	qu bie ma	747
+去的	qu de	2000
+去的话	qu de hua	747
+去过吗	qu guo ma	747
+去海南	qu hai nan	747
+去好了	qu hao le	747
+去旅游	qu lv you	747
+去墓土	qu mu tu	747
+去图书馆	qu tu shu guan	367
+去完	qu wan	2000
+全是人	quan shi ren	747
+确实多	que shi duo	747
+确实确实	que shi que shi	367
+确实像	que shi xiang	747
+让我听	rang wo ting	747
+让我玩	rang wo wan	747
+热闹的	re nao de	747
+人都麻	ren dou ma	747
+人都要	ren dou yao	747
+人多的	ren duo de	747
+人多吗	ren duo ma	747
+人好多	ren hao duo	747
+日啊	ri a	2000
+软件了	ruan jian le	747
+瑞拉	rui la	2000
+润了	run le	2000
+三缺	san que	2000
+啥都能	sha dou neng	747
+啥工作	sha gong zuo	747
+啥课	sha ke	54
+啥钱	sha qian	8
+鲨鲨	sha sha	563
+啥事没有	sha shi mei you	367
+啥书	sha shu	222
+啥也不会	sha ye bu hui	367
+啥也没有	sha ye mei you	367
+啥游戏	sha you xi	747
+上海啊	shang hai a	747
+上完了	shang wan le	747
+上我	shang wo	33
+上学吗	shang xue ma	747
+少个	shao ge	2000
+烧烤了	shao kao le	747
+蛇院	she yuan	274
+身边的	shen bian de	747
+什么刺激	shen me ci ji	367
+什么个	shen me ge	108
+生活啊	sheng huo a	747
+生日啊	sheng ri a	747
+逝吧	shi ba	2000
+识别不了	shi bie bu liao	367
+是干嘛	shi gan ma	747
+时侯	shi hou	2000
+时候啊	shi hou a	747
+时间吧	shi jian ba	747
+时间了	shi jian le	747
+是啥啊	shi sha a	747
+是是	shi shi	2000
+是玩	shi wan	2000
+实现的	shi xian de	747
+是这	shi zhe	2000
+收走了	shou zou le	747
+暑假了	shu jia le	747
+书了	shu le	2000
+数学好	shu xue hao	747
+数学吗	shu xue ma	747
+书也	shu ye	1058
+属于是	shu yu shi	747
+刷视频	shua shi pin	747
+睡得着吗	shui de zhe ma	367
+谁了	shui le	2000
+谁是你	shui shi ni	747
+谁输	shui shu	26
+睡睡了	shui shui le	747
+睡着的	shui zhao de	747
+说哈	shuo ha	2000
+说明她	shuo ming ta	747
+说去	shuo qu	2000
+说上	shuo shang	2000
+说说嘛	shuo shuo ma	747
+四千七	si qian qi	747
+四题	si ti	31
+送啥	song sha	2000
+送完	song wan	3
+宿舍的	su she de	747
+宿舍了	su she le	747
+素士	su shi	2000
+苏总	su zong	2000
+算出来了	suan chu lai le	367
+随便打	sui bian da	747
+随便拍	sui bian pai	747
+虽然但是	sui ran dan shi	367
+所带来	suo dai lai	747
+嗦嘎	suo ga	2000
+所以是	suo yi shi	747
+他还要	ta hai yao	747
+他后面	ta hou mian	747
+他两	ta liang	2000
+她两	ta liang	2000
+他们了	ta men le	747
+太肝	tai gan	172
+台湾的	tai wan de	747
+太羡慕了	tai xian mu le	367
+太真实	tai zhen shi	747
+谭小	tan xiao	303
+唐小	tang xiao	1
+特别难	te bie nan	747
+特想	te xiang	24
+提前买	ti qian mai	747
+提前说	ti qian shuo	747
+提现过	ti xian guo	747
+体验卡	ti yan ka	747
+体验下	ti yan xia	747
+天开始	tian kai shi	747
+天天点	tian tian dian	747
+听不	ting bu	64
+听到了没	ting dao le mei	367
+挺嗨	ting hai	26
+挺好的了	ting hao de le	367
+挺好哈	ting hao ha	747
+挺久的	ting jiu de	747
+停课了	ting ke le	747
+挺厉害啊	ting li hai a	367
+挺牛	ting niu	2000
+挺巧	ting qiao	12
+挺惬意	ting qie yi	747
+听我妈	ting wo ma	747
+挺严	ting yan	10
+退啊	tui a	2000
+退烧了	tui shao le	747
+妥妥的	tuo tuo de	747
+外出了	wai chu le	747
+外卖吗	wai mai ma	747
+外面吃	wai mian chi	747
+完饭	wan fan	1300
+玩哪	wan na	2000
+晚自习了	wan zi xi le	367
+晚自习吗	wan zi xi ma	367
+网断了	wang duan le	747
+王进	wang jin	8
+网课了	wang ke le	747
+王丽	wang li	890
+王丽华	wang li hua	3
+为哈	wei ha	2000
+为世界	wei shi jie	747
+位置了	wei zhi le	747
+稳点	wen dian	25
+问就	wen jiu	58
+问你了	wen ni le	747
+问题就是	wen ti jiu shi	367
+问题了	wen ti le	747
+我爱死	wo ai si	747
+我背	wo bei	2000
+我表弟	wo biao di	747
+我重新	wo chong xin	747
+我带个	wo dai ge	747
+我等会	wo deng hui	747
+我都得	wo dou de	747
+我都快	wo dou kuai	747
+我都行	wo dou xing	747
+我都在	wo dou zai	747
+我饭卡	wo fan ka	747
+我分	wo fen	2000
+我父母	wo fu mu	747
+我感觉你	wo gan jue ni	367
+我刚来	wo gang lai	747
+我高二	wo gao er	747
+我高一	wo gao yi	747
+我还不如	wo hai bu ru	367
+我还喜欢	wo hai xi huan	367
+我好久	wo hao jiu	747
+我恨死	wo hen si	747
+我会跟	wo hui gen	747
+我讲的	wo jiang de	747
+我叫我	wo jiao wo	747
+我今晚	wo jin wan	747
+我九点	wo jiu dian	747
+我就过去	wo jiu guo qu	367
+我看的	wo kan de	747
+我康康	wo kang kang	747
+我快	wo kuai	2000
+我快死了	wo kuai si le	367
+我来接	wo lai jie	747
+我留言	wo liu yan	747
+我妈说	wo ma shuo	747
+我妈做饭	wo ma zuo fan	367
+我没用	wo mei yong	747
+我那个	wo na ge	747
+我起来	wo qi lai	747
+我其实	wo qi shi	747
+我请假	wo qing jia	747
+我去买	wo qu mai	747
+我上次	wo shang ci	747
+我上课	wo shang ke	747
+我舍友	wo she you	747
+我身边的	wo shen bian de	367
+我什么	wo shen me	747
+我是跟	wo shi gen	747
+我说的	wo shuo de	747
+我说是	wo shuo shi	747
+我搜	wo sou	2000
+我退了	wo tui le	747
+我晚点	wo wan dian	747
+我下午	wo xia wu	747
+我现	wo xian	2000
+我羡慕	wo xian mu	747
+我现在去	wo xian zai qu	367
+我想回	wo xiang hui	747
+我想回家	wo xiang hui jia	367
+我想拍	wo xiang pai	747
+我消息	wo xiao xi	747
+我小学	wo xiao xue	747
+我学校	wo xue xiao	747
+我要看看	wo yao kan kan	367
+我爷	wo ye	2000
+我也好困	wo ye hao kun	367
+我也就	wo ye jiu	747
+我也问	wo ye wen	747
+我一般	wo yi ban	747
+我用的	wo yong de	747
+我有空	wo you kong	747
+我有啥	wo you sha	747
+我有时候	wo you shi hou	367
+我咋	wo za	2000
+我在打	wo zai da	747
+我这都	wo zhe dou	747
+我这了	wo zhe le	747
+我这也是	wo zhe ye shi	367
+我这张	wo zhe zhang	747
+我这种	wo zhe zhong	747
+我真的	wo zhen de	747
+我直接	wo zhi jie	747
+我只在	wo zhi zai	747
+我中午	wo zhong wu	747
+我主要是	wo zhu yao shi	367
+我自己玩	wo zi ji wan	367
+五到	wu dao	2000
+无法连	wu fa lian	747
+午饭了	wu fan le	747
+务器	wu qi	2000
+吴学谦	wu xue qian	747
+五针	wu zhen	394
+无助的	wu zhu de	747
+希望是	xi wang shi	747
+下大	xia da	1022
+下午的	xia wu de	747
+下午呢	xia wu ne	747
+羡慕了	xian mu le	747
+先睡了	xian shui le	747
+先玩	xian wan	2000
+现在啊	xian zai a	747
+现在充	xian zai chong	747
+现在出来	xian zai chu lai	367
+现在看	xian zai kan	747
+现在了	xian zai le	747
+想磕	xiang ke	154
+想啥	xiang sha	205
+详细点	xiang xi dian	747
+相信的	xiang xin de	747
+想要这种	xiang yao zhe zhong	367
+小蛋糕	xiao dan gao	747
+小分	xiao fen	261
+晓芬	xiao fen	261
+晓莉	xiao li	2000
+小说了	xiao shuo le	747
+写啊	xie a	2000
+写会	xie hui	2000
+写完啊	xie wan a	747
+谢谢同学	xie xie tong xue	367
+新老师	xin lao shi	747
+新能	xin neng	2000
+新闻了	xin wen le	747
+星穹	xing qiong	2000
+续火	xu huo	149
+徐静	xu jing	73
+需求是	xu qiu shi	184
+徐秀	xu xiu	2000
+选好了	xuan hao le	747
+选啥	xuan sha	2000
+学考	xue kao	2000
+学啥	xue sha	2000
+学校的	xue xiao de	747
+学校了	xue xiao le	747
+学校吗	xue xiao ma	747
+学一	xue yi	1547
+压好	ya hao	50
+燕姐	yan jie	2000
+研究研究	yan jiu yan jiu	367
+杨杰	yang jie	18
+要吧	yao ba	2000
+要不你来	yao bu ni lai	367
+要不你们	yao bu ni men	367
+要不找	yao bu zhao	747
+要饿死	yao e si	747
+要经历	yao jing li	747
+要来拿	yao lai na	747
+要求嘛	yao qiu ma	747
+要去办	yao qu ban	747
+要去了	yao qu le	747
+要上课	yao shang ke	747
+要试	yao shi	2000
+要是能	yao shi neng	747
+要收费	yao shou fei	747
+要有的	yao you de	747
+要早起	yao zao qi	747
+也不让	ye bu rang	747
+也发	ye fa	2000
+也还行	ye hai xing	747
+也好好看	ye hao hao kan	367
+也好看	ye hao kan	747
+也困	ye kun	2000
+也没吃	ye mei chi	747
+也确实	ye que shi	747
+也是一个	ye shi yi ge	367
+也挺好的	ye ting hao de	367
+也玩	ye wan	2000
+夜宵了	ye xiao le	747
+也要换	ye yao huan	747
+也有一点	ye you yi dian	367
+一辈子了	yi bei zi le	367
+一点吗	yi dian ma	747
+一个公司	yi ge gong si	367
+一个学校	yi ge xue xiao	367
+一个也	yi ge ye	747
+一俩	yi lia	2000
+一下我	yi xia wo	747
+英东	ying dong	1
+应该到了	ying gai dao le	367
+应该都	ying gai dou	747
+应该就	ying gai jiu	747
+应该没有	ying gai mei you	367
+应该是的	ying gai shi de	367
+应该是要	ying gai shi yao	367
+永劫	yong jie	15
+用这个	yong zhe ge	747
+有吧	you ba	2000
+有点多啊	you dian duo a	367
+有点难搞	you dian nan gao	367
+有点怕了	you dian pa le	367
+有点兴趣	you dian xing qu	367
+有电子版	you dian zi ban	367
+又懂了	you dong le	747
+有房产	you fang chan	747
+有几	you ji	2000
+有空不	you kong bu	747
+有女生	you nv sheng	747
+有去	you qu	2000
+有玩	you wan	2000
+有位置	you wei zhi	747
+游戏本	you xi ben	747
+有照片	you zhao pian	747
+有座位	you zuo wei	747
+云野	yun ye	2000
+咋都	za dou	2000
+咋搞啊	za gao a	747
+咋加	za jia	362
+咋就	za jiu	2000
+咋们	za men	122
+咋睡	za shui	14
+咋学	za xue	2000
+咋样的	za yang de	747
+咋样了	za yang le	747
+咋样嘛	za yang ma	747
+在飞机	zai fei ji	747
+在讲话	zai jiang hua	747
+在卷	zai juan	2000
+再睡	zai shui	2000
+再睡会	zai shui hui	747
+在五楼	zai wu lou	747
+攒攒	zan zan	2000
+早点来	zao dian lai	747
+早醒	zao xing	2000
+早着	zao zhe	2000
+贼大	zei da	2000
+怎么个	zen me ge	747
+怎么会有	zen me hui you	367
+怎么计算	zen me ji suan	367
+怎么接	zen me jie	747
+怎么区分	zen me qu fen	367
+摘点	zhai dian	2
+战雷	zhan lei	2000
+张世文	zhang shi wen	747
+找不到人	zhao bu dao ren	367
+找老师	zhao lao shi	142
+这吧	zhe ba	2000
+这边的	zhe bian de	747
+这边就	zhe bian jiu	747
+这不得	zhe bu de	747
+这不好吧	zhe bu hao ba	367
+这点了	zhe dian le	747
+这个叫	zhe ge jiao	747
+这个也是	zhe ge ye shi	367
+这老师	zhe lao shi	747
+这了	zhe le	2000
+这么卷	zhe me juan	747
+着你	zhe ni	2000
+这鸟	zhe niao	2000
+这气质	zhe qi zhi	747
+这头像	zhe tou xiang	747
+这网	zhe wang	2000
+这学校	zhe xue xiao	747
+这样呀	zhe yang ya	747
+这应该	zhe ying gai	747
+这雨	zhe yu	2000
+这咋	zhe za	2000
+这咋搞	zhe za gao	747
+这真的	zhe zhen de	747
+这种吗	zhe zhong ma	747
+真的服了	zhen de fu le	367
+真没见	zhen mei jian	747
+真难打	zhen nan da	747
+真实了	zhen shi le	747
+整杯	zheng bei	172
+正常的	zheng chang de	747
+之后的	zhi hou de	747
+直接上	zhi jie shang	747
+直接睡	zhi jie shui	105
+志兰	zhi lan	22
+之类的	zhi lei de	747
+之前去	zhi qian qu	747
+中国时间	zhong guo shi jian	367
+中介的	zhong jie de	747
+中介说	zhong jie shuo	747
+种人	zhong ren	2000
+周丽	zhou li	349
+周五了	zhou wu le	747
+注册的	zhu ce de	747
+煮点	zhu dian	136
+主任的	zhu ren de	747
+主要怕	zhu yao pa	747
+主要我	zhu yao wo	747
+转你	zhuan ni	2000
+转学了	zhuan xue le	747
+专业了	zhuan ye le	747
+壮观的	zhuang guan de	747
+卓雅	zhuo ya	19
+自己好	zi ji hao	747
+自己一个	zi ji yi ge	367
+总结一下	zong jie yi xia	367
+走高考	zou gao kao	747
+最大的	zui da de	747
+最吊	zui diao	157
+最多的	zui duo de	747
+做吃	zuo chi	2000
+做为	zuo wei	2000
+作业了	zuo ye le	747
+考的	kao de	787
+要背	yao bei	1270
+好搭	hao da	542
+好堵	hao du	304
+好贱	hao jian	28
+好炫	hao xuan	9
+出息了	chu xi le	134
+太薄了	tai bao le	32
+太渣了	tai zha le	13
+带着吧	dai zhe ba	32
+推荐吗	tui jian ma	27
+那两天	na liang tian	2
+一起了	yi qi le	2
+这个点	zhe ge dian	263
+在学习	zai xue xi	310

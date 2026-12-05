@@ -1,0 +1,16 @@
+# iOS (紫毫) variant of Aries' desktop/Mac A-segment patch.
+# Grammar: 万象 LTS model (downloaded in 紫毫 via 方案 -> 语法模型 menu;
+# the 382MB .gram is not shipped in this repo). Fallback: zh-moqi.gram
+# is included; change language to zh-moqi if the 万象 model is absent.
+patch:
+  grammar:
+    language: wanxiang-lts-zh-hans
+    non_collocation_penalty: -4
+    collocation_max_length: 5
+    collocation_min_length: 2
+    collocation_penalty: -14
+  translator/contextual_suggestions: true
+  translator/max_homophones: 4
+  translator/max_homographs: 2
+  translator/dictionary: rime_frost.extended
+  radical_reverse_lookup/dictionary: rime_frost.extended
