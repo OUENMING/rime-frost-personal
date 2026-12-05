@@ -101,8 +101,11 @@ engine:
     - uniquifier                                    # 去重
 
 grammar:
-  language: zh-moqi  # 这个很小几乎不起作用但是不能不配置，为了让non_collocation_penalty生效（只要有值就行 不过模型不存在日志里会报错）
+  language: wanxiang-lts-zh-hans  # 万象 LTS（紫毫内下载；模型缺席时回退 zh-moqi.gram，把本行改回 zh-moqi）
   non_collocation_penalty: -4           # 重要！！！！  这个值非常重要，是整句时的组词惩罚，默认值-12惩罚太大了，不适合白霜词库
+  collocation_max_length: 5
+  collocation_min_length: 2
+  collocation_penalty: -14
 
 # Lua 配置: 日期、时间、星期、ISO 8601、时间戳的触发关键字
 date_translator:
@@ -240,9 +243,10 @@ pin_cand_filter:
 translator:
   grammar_penalty: -4
   max_homophones: 4
-  max_homographs: 4
+  max_homographs: 2
   max_sentences: 3
-  dictionary: rime_frost        # 挂载词库 rime_frost.dict.yaml
+  contextual_suggestions: true
+  dictionary: rime_frost.extended        # 挂载词库 rime_frost.extended.dict.yaml（含个人热词）
   spelling_hints: 8           # corrector.lua ：为了让错音错字提示的 Lua 同时适配全拼双拼，将拼音显示在 comment 中
   always_show_comments: true  # corrector.lua ：Rime 默认在 preedit 等于 comment 时取消显示 comment，这里强制一直显示，供 corrector.lua 做判断用。
   initial_quality: 1.2        # 拼音的权重应该比英文大
@@ -361,7 +365,7 @@ radical_reverse_lookup:
   tags: [ radical_lookup ]
   # dictionary 为拼音标注来源。目前是显示本方案词库的注音，可去部件拆字方案下载更全的、带声调的、已编译好的词典
   # https://github.com/mirtlecn/rime-radical-pinyin?tab=readme-ov-file#%E5%8F%8D%E6%9F%A5%E5%B8%A6%E5%A3%B0%E8%B0%83%E6%B3%A8%E9%9F%B3
-  dictionary: rime_frost
+  dictionary: rime_frost.extended
   # comment_format:     # 自定义 comment，例如在左右加上括号
   #  - xform/^/(/
   #  - xform/$/)/

@@ -10,6 +10,8 @@ Aries 的白霜拼音三端同步仓库：桌面（小狼毫/AIME）与 iPhone �
 - 其他方案文件保留：注音、朙月拼音、各双拼变体、笔画九键等（五笔、仓颉、墨奇小鹤单字已按机主意愿移除）（`default.yaml` 的 schema_list 只启用白霜全拼，小鹤/九键及其余方案文件在仓内备用（取消注释即可启用））
 - `essay.txt`、`zh-moqi.gram`、`opencc/`（含 .ocd2）、`custom_phrase.txt`（个人快捷短语）均已包含
 - 拆字反查已指向 extended 词典，避免手机重复编译一份 60MB 词库
+- 个人补丁（万象语法参数、extended 词典指向、contextual_suggestions 等）已直接写进 `rime_frost.schema.yaml` 本体，不依赖 custom.yaml 是否生效；`rime_frost.custom.yaml` 保留同值补丁作冗余
+- 腾讯词向量（tencent_1/2/3）保持未启用：34 万条权重全为 0 的长尾短语，与桌面/Mac 一致；想启用取消 extended 词典里的注释即可
 - 英文：`melt_eng` + `en_dicts/en_ext`（含个人英文补充）
 - 个人热词：`hotwords.dict.yaml`（C3 版），经 `rime_frost.extended.dict.yaml` 的 import_tables 并入主词典
 - 语法参数：各方案的 `*.custom.yaml` 挂万象整句模型（non_collocation_penalty -4、collocation -14 等，与桌面一致）
