@@ -1,0 +1,7 @@
+build/
+*.userdb
+*.userdb.txt
+installation.yaml
+sync/
+*.gram
+
